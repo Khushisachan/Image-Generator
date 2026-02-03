@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Image-Generator/static/css/main.e6c13ad2.css",
+    "main.js": "/Image-Generator/static/js/main.1538f0eb.js",
+    "static/js/453.20359781.chunk.js": "/Image-Generator/static/js/453.20359781.chunk.js",
+    "index.html": "/Image-Generator/index.html",
+    "main.e6c13ad2.css.map": "/Image-Generator/static/css/main.e6c13ad2.css.map",
+    "main.1538f0eb.js.map": "/Image-Generator/static/js/main.1538f0eb.js.map",
+    "453.20359781.chunk.js.map": "/Image-Generator/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.1538f0eb.js"
+  ]
+}
